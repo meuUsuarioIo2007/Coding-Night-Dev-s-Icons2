@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🚀 Coding Night Dev's Icons</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0d1117;
+      color: #fff;
+      text-align: center;
+      padding: 40px;
+    }
+
+    h2 {
+      margin-bottom: 30px;
+    }
+
+    .skills-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .skill-box {
+      background: #161b22;
+      border-radius: 12px;
+      padding: 15px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .skill-box:hover {
+      transform: translateY(-6px) scale(1.05);
+      background: #1f6feb;
+      box-shadow: 0 0 15px rgba(31, 111, 235, 0.8);
+    }
+
+    .skill-box img {
+      height: 40px;
+      margin-bottom: 10px;
+    }
+
+    .skill-name {
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    /* Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      padding-top: 100px;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background: rgba(0,0,0,0.8);
+    }
+
+    .modal-content {
+      background: #161b22;
+      margin: auto;
+      padding: 20px;
+      border-radius: 12px;
+      width: 80%;
+      max-width: 500px;
+      text-align: center;
+      color: #fff;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+      position: relative;
+    }
+
+    .modal-content img {
+      height: 60px;
+      margin-bottom: 15px;
+    }
+
+    .close {
+      color: #aaa;
+      position: absolute;
+      right: 15px;
+      top: 10px;
+      font-size: 24px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .close:hover {
+      color: #fff;
+    }
+
+    .modal-link {
+      margin-top: 10px;
+      display: block;
+      color: #1f6feb;
+      word-break: break-all;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 10px 5px 0;
+      padding: 8px 16px;
+      background: #1f6feb;
+      border: none;
+      border-radius: 6px;
+      color: #fff;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background 0.3s;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: #1054b5;
+    }
+  </style>
+</head>
+<body>
+  <h2>🚀 Coding Night Dev's Icons</h2>
+
+  <div class="skills-container">
+    <div class="skills-container">
+  <div class="skill-box" data-name="Python" data-img="https://i.postimg.cc/Y0P7hjvK/icons8-python-48.png"><img src="https://i.postimg.cc/Y0P7hjvK/icons8-python-48.png" alt="Python"><div class="skill-name">Python</div></div>
+  <div class="skill-box" data-name="C" data-img="https://cdn.iconscout.com/icon/free/png-512/c-programming-569564.png"><img src="https://cdn.iconscout.com/icon/free/png-512/c-programming-569564.png" alt="C"><div class="skill-name">C</div></div>
+  <div class="skill-box" data-name="JavaScript" data-img="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"><img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="JavaScript"><div class="skill-name">JavaScript</div></div>
+  <div class="skill-box" data-name="TypeScript" data-img="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png"><img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" alt="TypeScript"><div class="skill-name">TypeScript</div></div>
+  <div class="skill-box" data-name="Node.js" data-img="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"><img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" alt="Node.js"><div class="skill-name">Node.js</div></div>
+  <div class="skill-box" data-name="HTML5" data-img="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"><img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" alt="HTML5"><div class="skill-name">HTML5</div></div>
+  <div class="skill-box" data-name="CSS" data-img="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"><img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" alt="CSS"><div class="skill-name">CSS</div></div>
+  <div class="skill-box" data-name="Bootstrap" data-img="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bootstrap/bootstrap.png"><img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bootstrap/bootstrap.png" alt="Bootstrap"><div class="skill-name">Bootstrap</div></div>
+  <div class="skill-box" data-name="React" data-img="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"><img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" alt="React"><div class="skill-name">React</div></div>
+  <div class="skill-box" data-name="MySQL" data-img="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"><img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" alt="MySQL"><div class="skill-name">MySQL</div></div>
+  <div class="skill-box" data-name="Laravel" data-img="https://i.postimg.cc/Pr7RLQ9Y/laravel-logo-svgstack-com-28681759058949.png"><img src="https://i.postimg.cc/Pr7RLQ9Y/laravel-logo-svgstack-com-28681759058949.png" alt="Laravel"><div class="skill-name">Laravel</div></div>
+  <div class="skill-box" data-name="PostgreSQL" data-img="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png"><img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png" alt="PostgreSQL"><div class="skill-name">PostgreSQL</div></div>
+  <div class="skill-box" data-name="MongoDB" data-img="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png"><img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" alt="MongoDB"><div class="skill-name">MongoDB</div></div>
+  <div class="skill-box" data-name="React" data-img="https://i.postimg.cc/L4BjJtCw/react-icon-svgstack-com-29171759058979.png"><img src="https://i.postimg.cc/L4BjJtCw/react-icon-svgstack-com-29171759058979.png" alt="React"><div class="skill-name">React</div></div>
+  <div class="skill-box" data-name="PHP" data-img="https://i.postimg.cc/LXSnS7pg/php-logo-svgstack-com-29001759058974.png"><img src="https://i.postimg.cc/LXSnS7pg/php-logo-svgstack-com-29001759058974.png" alt="PHP"><div class="skill-name">PHP</div></div>
+  <div class="skill-box" data-name="Flutter" data-img="https://i.postimg.cc/pV5ZG5dm/flutter-logo-svgstack-com-28331759059179.png"><img src="https://i.postimg.cc/pV5ZG5dm/flutter-logo-svgstack-com-28331759059179.png" alt="Flutter"><div class="skill-name">Flutter</div></div>
+  <div class="skill-box" data-name="Kotlin" data-img="https://i.postimg.cc/6qZfygPY/kotlin-logo-svgstack-com-28671759059010.png"><img src="https://i.postimg.cc/6qZfygPY/kotlin-logo-svgstack-com-28671759059010.png" alt="Kotlin"><div class="skill-name">Kotlin</div></div>
+  <div class="skill-box" data-name="Go" data-img="https://i.postimg.cc/C58szX2Q/go-lang-logo-svgstack-com-28411759059018.png"><img src="https://i.postimg.cc/C58szX2Q/go-lang-logo-svgstack-com-28411759059018.png" alt="Go"><div class="skill-name">Go</div></div>
+  <div class="skill-box" data-name="Rust" data-img="https://i.postimg.cc/8cvmj9Yx/rust-logo-svgstack-com-31291759059030.png"><img src="https://i.postimg.cc/8cvmj9Yx/rust-logo-svgstack-com-31291759059030.png" alt="Rust"><div class="skill-name">Rust</div></div>
+  <div class="skill-box" data-name="Lua" data-img="https://i.postimg.cc/dQZBHZ0s/lua-programming-logo-svgstack-com-28731759059038.png"><img src="https://i.postimg.cc/dQZBHZ0s/lua-programming-logo-svgstack-com-28731759059038.png" alt="Lua"><div class="skill-name">Lua</div></div>
+  <div class="skill-box" data-name="MySQL" data-img="https://i.postimg.cc/MZfDPfGZ/mysql-logo-svgstack-com-28851759059128.png"><img src="https://i.postimg.cc/MZfDPfGZ/mysql-logo-svgstack-com-28851759059128.png" alt="MySQL"><div class="skill-name">MySQL</div></div>
+  <div class="skill-box" data-name="Ubuntu" data-img="https://i.postimg.cc/NG24J20j/ubuntu-logo-svgstack-com-31491759059144.png"><img src="https://i.postimg.cc/NG24J20j/ubuntu-logo-svgstack-com-31491759059144.png" alt="Ubuntu"><div class="skill-name">Ubuntu</div></div>
+  <div class="skill-box" data-name="Postman" data-img="https://i.postimg.cc/7PJVsJL6/postman-logo-svgstack-com-29031759059157.png"><img src="https://i.postimg.cc/7PJVsJL6/postman-logo-svgstack-com-29031759059157.png" alt="Postman"><div class="skill-name">Postman</div></div>
+  <div class="skill-box" data-name="GitHub" data-img="https://i.postimg.cc/Bb43X9Yx/github-logo-svg-svgstack-com-28391759063368.png"><img src="https://i.postimg.cc/Bb43X9Yx/github-logo-svg-svgstack-com-28391759063368.png" alt="GitHub"><div class="skill-name">GitHub</div></div>
+  <div class="skill-box" data-name="Git" data-img="https://i.postimg.cc/4yN0DJFZ/git-logo-svg-svgstack-com-28381759063388.png"><img src="https://i.postimg.cc/4yN0DJFZ/git-logo-svg-svgstack-com-28381759063388.png" alt="Git"><div class="skill-name">Git</div></div>
+  <div class="skill-box" data-name="GitLab" data-img="https://i.postimg.cc/hv52NVd1/gitlab-logo-svgstack-com-28401759063409.png"><img src="https://i.postimg.cc/hv52NVd1/gitlab-logo-svgstack-com-28401759063409.png" alt="GitLab"><div class="skill-name">GitLab</div></div>
+  <div class="skill-box" data-name="Copilot" data-img="https://i.postimg.cc/vBPh65Xx/github-copilot-logo-svgstack-com-28101759063414.png"><img src="https://i.postimg.cc/vBPh65Xx/github-copilot-logo-svgstack-com-28101759063414.png" alt="Copilot"><div class="skill-name">Copilot</div></div>
+</div>
+
+  </div>
+
+  <!-- Modal -->
+  <div id="skillModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <img id="modalImg" src="" alt="">
+      <h3 id="modalName"></h3>
+      <a id="modalLink" href="" target="_blank" class="modal-link"></a>
+      <button id="copyBtn" class="btn">📋 Copiar Link</button>
+      <a id="downloadBtn" class="btn" download>⬇️ Download</a>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById("skillModal");
+    const modalImg = document.getElementById("modalImg");
+    const modalName = document.getElementById("modalName");
+    const modalLink = document.getElementById("modalLink");
+    const copyBtn = document.getElementById("copyBtn");
+    const downloadBtn = document.getElementById("downloadBtn");
+    const span = document.getElementsByClassName("close")[0];
+
+    document.querySelectorAll(".skill-box").forEach(box => {
+      box.addEventListener("click", () => {
+        const name = box.getAttribute("data-name");
+        const img = box.getAttribute("data-img");
+        modal.style.display = "block";
+        modalImg.src = img;
+        modalName.textContent = name;
+        modalLink.href = img;
+        modalLink.textContent = img;
+        downloadBtn.href = img;
+
+        copyBtn.onclick = () => {
+          navigator.clipboard.writeText(img).then(() => {
+            copyBtn.textContent = "✔ Copiado!";
+            setTimeout(() => copyBtn.textContent = "📋 Copiar Link", 2000);
+          });
+        };
+      });
+    });
+
+    span.onclick = () => modal.style.display = "none";
+    window.onclick = (event) => {
+      if (event.target == modal) modal.style.display = "none";
+    };
+  </script>
+</body>
+</html>
